@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background-color: maroon;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.weather_container {
+    color: white;
+}
+
+.temprature {
+    font-size: 5rem;
+}
+
+.time_location {
+    font-size: 2rem;
+}
+
+.condition {
+    margin: 0.5rem;
+    margin-left: 0.2rem;
+}
+
+nav form input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    border-bottom: 2px solid white;
+    color: white;
+    cursor: pointer;
+    padding: 0.5rem;
+    font-size: 1.2rem;
+}
+
+nav form button {
+    padding: 0.5rem;
+    padding-inline: 1 rem;
+    font-size: 1.2rem;
+
+}
