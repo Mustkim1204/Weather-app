@@ -21,8 +21,6 @@ const fetchresult = async (targetLocation) => {
     const res = await fetch(url);
     const data = await res.json();
 
-    console.log(data);
-
     temp.innerHTML = data.current.temp_c + "°C";
     region.innerHTML = data.location.name;
     condition_img.src = data.current.condition.icon;
@@ -37,6 +35,9 @@ const fetchresult = async (targetLocation) => {
     time.innerHTML = splittime + " - " + currentday;
 }
 
+fetchresult(target);
+
+
 function searchButton(e) {
     e.preventDefault();
 
@@ -46,7 +47,7 @@ function searchButton(e) {
 
 }
  
-fetchresult(target);
+
 
 const getDayName = (number) => {
     switch(number){
